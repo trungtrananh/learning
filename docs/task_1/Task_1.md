@@ -12,6 +12,7 @@ Chuyển đề cương thành giáo án để người mới hiểu ngân hàng 
 - Bắt đầu khi đầu ra của [Task 0](../task_0/Task_0.md) đã sẵn sàng. Xem mục sản phẩm và bài kiểm tra trong nhật ký của Task đó.
 - [Đề cương](../de_cuong_khoa_hoc.md)
 - [Kiến trúc tham chiếu](../kientruc_hethong.md)
+- [Template khóa học](../nguon/template-khoa-hoc.md), tham khảo cách mỗi buổi nối Theory với Lab và cách đặc tả capstone.
 
 ## Sản phẩm cần bàn giao
 

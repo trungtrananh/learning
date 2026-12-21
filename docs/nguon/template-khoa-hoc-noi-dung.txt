@@ -1,0 +1,203 @@
+Recommendation System 
+	Bootcamp Recommendation System 
+	🎯Mục tiêu:
+     1. Hiểu nền tảng RecSys: Nắm các khái niệm cốt lõi, use case thực tế và cách hình thành bài toán gợi ý.
+     2. Thành thạo xử lý dữ liệu cho RecSys: Biết cách xây dựng pipeline dữ liệu, feature tables và chuẩn bị dữ liệu cho mô hình.
+     3. Nắm vững vòng đời mô hình: Thực hành train/val/test và dùng đúng các chỉ số đánh giá đặc thù của RecSys.
+     4. Xây dựng nhiều thuật toán gợi ý: Từ CF, Content-based → Matrix Factorization → Two-Tower → Sequence → Item2Vec.
+     5. Huấn luyện mô hình ở quy mô lớn: Sử dụng GPU, PyTorch Lightning, DDP cho bài toán embedding và training tốc độ cao.
+     6. Triển khai hệ thống RecSys hoàn chỉnh: Batch serving với Redis, online serving qua API, xây dựng các endpoint recommendation.
+     7. Cải thiện mô hình & A/B Testing: Biết cách phân tích lỗi, tối ưu mô hình, chạy A/B test hoặc bandit để cải thiện hiệu quả.
+     8. Làm đồ án RecSys end-to-end: Xây dựng hệ thống gợi ý hoàn chỉnh và demo realtime bằng Gradio UI.
+	🎯Yêu cầu đầu vào:
+     1. Kiến thức kỹ thuật tối thiểu
+         • Python cơ bản.
+         • Hiểu biết nền tảng về Machine Learning (train/test, loss function, vector/embedding).
+         • Làm việc được với NumPy và pandas.
+     2. Kinh nghiệm Data cơ bản
+        • Biết SQL ở mức truy vấn phổ biến (JOIN, GROUP BY, WINDOW…).
+        • Có trải nghiệm làm việc với data warehouse hoặc data lake là một lợi thế.
+     3. Kiến thức ML phục vụ RecSys
+       • Đã từng thao tác với mô hình ML truyền thống (logistic regression, tree model) là lợi thế nhưng không bắt buộc.
+       • Có hiểu biết về vector representation là một bonus.
+     4. Công cụ
+       • Laptop có GPU hoặc khả năng truy cập Colab Pro/Kaggle/compute GPU.
+       • Biết làm việc trong môi trường Python (conda, pip).
+     5. Mindset
+      • Sẵn sàng viết code tương đối nhiều.
+      • Chủ động thử nghiệm & tối ưu mô hình.
+      • Hứng thú với các bài toán gợi ý, sản phẩm cá nhân hóa, growth & marketing AI.	👨‍🏫 Giảng viên – TS. Lê Thiện Hòa (Data Expert)
+   • Tiến sĩ Khoa học Máy tính – Đại học Lorraine (Pháp)
+   • Cựu nghiên cứu sinh tại Google Research Zurich
+   • Giảng viên cao học Erasmus Mundus (EU); giảng viên AI Engineer – Cole.vn
+   • Kinh nghiệm tại các vị trí cấp cao trong AI/Data: Senior Expert – Techcombank; Lead Data Scientist – Zalo; Senior Data Scientist – MoMo, Geniebook (Singapore); Applied Scientist – Myli.io (Pháp)
+Thành tích nổi bật:
+   • Công bố nghiên cứu tại AAAI, COLING, ICANN
+   • Reviewer & mentor các hội thảo AI quốc tế
+   • Tham dự các chương trình: Google NLP Summit, Vector Institute Summer School, FADEx France–US
+LinkedIn: Hòa Lê
+	Buổi 1 (Thứ 6, 26.12)	Theory	Lab
+	Implicit Feedback, Data Sparsity & Evaluation
+	1. RecSys Pipeline Overview
+         - Retrieval – Ranking – Reranking – Feedback Loop
+2. Explicit vs Implicit Feedback
+         - Positive-only signals
+         - Binary vs weighted implicit (click/view/cart/purchase)
+         - Time-decay weighting
+3. Data Sparsity & Long-tail
+         - User sparse, item sparse
+         - Popularity bias
+         - Solutions: smoothing, item2vec, session signals
+4. Negative Sampling
+         - Random, popularity-weighted, in-batch negatives
+         - Hard negative sampling
+5. Evaluation (Offline + Online)
+         - Precision@K, Recall@K, NDCG
+         - Coverage, Novelty, Diversity
+         - Temporal split, Leave-one-out split
+         - A/B testing basics, logging bias	- Load implicit dataset → build CSR matrix
+- Sessionization + time decay score
+- Negative sampling (random & popularity)
+- Train/test (Leave-one-out, temporal)
+- Calculate metrics: Recall@K, NDCG@K
+- Compare 3 baseline models: Random, Popularity, Item-based kNN
+	Buổi 2 (Thứ 6, 02.01)	Theory	Lab
+	ALS + BPR	1. Implicit ALS
+         - Confidence matrix
+         - Matrix factorization objective
+         - Khi ALS phù hợp hơn deep models
+2. BPR (Bayesian Personalized Ranking)
+         - Pairwise loss
+         - Negative sampling strategy
+         - Ranking objective vs pointwise
+3. So sánh ALS vs BPR
+         - Sparse data
+         - Cold start
+         - Scalability	- Train ALS (implicit library / PySpark)
+- Implement BPR-MF từ PyTorch
+- Negative sampling pipeline
+- Evaluate ALS vs BPR
+- PCA visualize embedding
+- Mini experiment: impact of num_factors on Recall@K
+
+	Buổi 3 (Thứ 6, 16.01)	Theory	Lab
+	Word2vec / Item2vec + NeuMF	1. Word2vec RecSys interpretation
+         - User sequence → “sentence”
+         - Items → “words”
+         - Skip-gram with negative sampling
+         - Why item2vec is strong for cold-start
+2. Item2vec pipeline trong thực tế (retail, fintech)
+3. NeuMF
+         - GMF + MLP
+         - Interaction modeling
+4. So sánh MF vs item2vec vs NeuMF	- Generate item sequences (session-based)
+- Train item2vec (gensim / PyTorch)
+- Evaluate: item similarity search
+- Train NeuMF trên implicit dataset
+- Compare metrics:
+           - BPR-MF vs item2vec+MLP vs NeuMF
+
+	Buổi 4 (Thứ 6, 23.01)	Theory	Lab
+	Two-Tower + Deep FM Family
+	1. Two-Tower Model
+         - User tower – Item tower
+         - In-batch negative
+         - Hard negative mining
+         - Embedding sharing
+3. Wide & Deep
+         - Feature cross
+4. DeepFM, xDeepFM, DCN
+         - Feature interaction patterns	- Implement Two-tower PyTorch model
+- In-batch negative sampling
+- Export embeddings
+- ANN Search with FAISS for retrieval
+- Train DeepFM và compare AUC/Recall@K
+
+	Buổi 5 (Thứ 6, 30.01)	Theory	Lab
+	Graph-based RecSys: 
+metapath2vec + GraphSAGE
+	1. RecSys as Graph
+         - Bipartite, heterogeneous
+2. metapath2vec
+         - Meta-path walk
+         - Skip-gram
+3. GraphSAGE
+         - Neighborhood sampling
+         - Aggregation
+4. LightGCN + PinSage (giới thiệu)	- Build bipartite graph (NetworkX / DGL)
+- Generate meta-path walks
+- Train metapath2vec embeddings
+- Train GraphSAGE
+- Evaluate retrieval using GNN embeddings
+
+	Buổi 6 (Thứ 6, 06.02)	Theory	Lab
+	Sequential Models với BERT4Rec	1. Sequential RecSys
+         - Session vs long-term behavior
+2. BERT4Rec
+         - Cloze objective
+         - Bidirectional attention
+         - Training dynamics
+3. SASRec vs GRU4Rec vs BERT4Rec
+4. Handling long sequences	- Preprocess sessions
+- Implement BERT4Rec masking
+- Train BERT4Rec
+- Compare SASRec vs BERT4Rec (Recall@K)
+- Visualize attention weights (optional)
+
+	Buổi 7 (Thứ 6, 13.02)	Theory	Lab
+	Multi-Armed Bandit / Contextual Bandit / Clustered Bandit
+	1. Explore–exploit fundamentals
+2. Multi-Armed Bandit
+        - ε-greedy
+        - UCB1
+        - Thompson Sampling
+3. Contextual Bandit
+        - Linear UCB
+        - LinTS
+4. Clustered Bandit
+        - User segmentation
+        - Sharing exploration among clusters
+5. Use cases trong RecSys:
+        - Exploration new items
+        - Homepage slot optimization
+        - Cold start users	- Simulate click environment
+- Implement:
+    ✔ ε-greedy
+    ✔ UCB1
+    ✔ Thompson Sampling
+- Plot cumulative reward curves
+- Implement Linear UCB trên user features
+- Clustered bandit simulation (k-means + UCB)
+
+	Buổi 8 (Thứ 6, 27.02)	Theory
+	LLM for RecSys
+	1. LLM for RecSys
+        - LLM-as-rewriter (query → intent)
+        - LLM-as-reranker
+        - LLM embeddings for retrieval
+2. Integration challenges
+        - Latency
+        - Cost
+        - Hallucination
+3. Designing LLM-enhanced RecSys pipeline
+	Capstone Project: End-to-End Mini Recommender System	Mục tiêu: Build một hệ thống RecSys mini hoàn chỉnh.
+Pipeline yêu cầu:
+      1. Data Pipeline
+                  - Preprocess implicit dataset
+                  - Train/test split
+      2. Retrieval Model (Two-Tower hoặc item2vec)
+                  - Train model
+                  - Export embeddings
+      3. ANN Search (FAISS)
+                  - Build index
+                  - Top-N retrieval
+      4. Ranking Model (MLP / NeuMF)
+                  - Rerank list từ retrieval
+      5. Optional: LLM Reranker
+                  - Use LLM to score items with prompt
+      6. API Serving
+                  - Build REST API: input user → retrieval → rerank → output top-K
+                  - Optional: Docker / FastAPI
+      7. Evaluation Report
+                 - Recall@K, NDCG@K
+                 - Ablation: Retrieval vs Ranking vs LLM

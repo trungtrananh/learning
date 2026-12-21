@@ -7,6 +7,7 @@ Repo lưu tài liệu xây dựng khóa học offline **Phân tích dữ liệu 
 | Việc | Đọc trước | Đọc thêm khi cần |
 |---|---|---|
 | Hiểu đối tượng học, đầu ra và lịch học | [Đề cương](docs/de_cuong_khoa_hoc.md) | [Sổ quyết định](docs/quyet_dinh.md) |
+| Dùng template khi thiết kế giáo án và capstone | [Mô tả template](docs/nguon/template-khoa-hoc.md) | [Nội dung trích xuất](docs/nguon/template-khoa-hoc-noi-dung.txt) |
 | Tra cứu Core Banking, PD, LGD, EAD, Early Warning, NPL, ECL hoặc AI Agent | [Kiến trúc tham chiếu](docs/kientruc_hethong.md) | [Ảnh nguồn](docs/nguon/README.md) |
 | Chạy một Task hoặc tìm việc tiếp theo | [Checklist](docs/check_list.md) | [Phân công session](docs/phan_cong_session.md) |
 | Tìm toàn bộ tài liệu | [Danh mục tài liệu](docs/README.md) | [Sổ quyết định](docs/quyet_dinh.md) |
