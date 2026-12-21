@@ -13,3 +13,17 @@
 | [Task 0](task_0/Task_0.md) · [Tiến độ](task_0/task_0_tiendo.md) | Master và nhật ký | Kiểm tra phạm vi lưu tài liệu nguồn và khởi tạo Harness |
 
 Mỗi Task gồm master `docs/task_N/Task_N.md` và nhật ký `docs/task_N/task_N_tiendo.md`. Checklist dẫn tới đúng cặp tệp của từng Task.
+
+## Task xây dựng khóa học
+
+| Master | Tiến độ | Phạm vi |
+|---|---|---|
+| [Task 1](task_1/Task_1.md) | [Nhật ký](task_1/task_1_tiendo.md) | Thiết kế giáo án và nền tảng nghiệp vụ ngân hàng |
+| [Task 2](task_2/Task_2.md) | [Nhật ký](task_2/task_2_tiendo.md) | Xây dựng ca vay tiêu dùng và bộ dữ liệu giả lập |
+| [Task 3](task_3/Task_3.md) | [Nhật ký](task_3/task_3_tiendo.md) | Soạn lab Excel kiểm tra dữ liệu và đối soát |
+| [Task 4](task_4/Task_4.md) | [Nhật ký](task_4/task_4_tiendo.md) | Soạn lab SQL truy vấn danh mục tín dụng |
+| [Task 5](task_5/Task_5.md) | [Nhật ký](task_5/task_5_tiendo.md) | Soạn lab Python làm sạch và chuẩn hóa dữ liệu |
+| [Task 6](task_6/Task_6.md) | [Nhật ký](task_6/task_6_tiendo.md) | Dựng dashboard Power BI và bài tập cảnh báo sớm |
+| [Task 7](task_7/Task_7.md) | [Nhật ký](task_7/task_7_tiendo.md) | Chuẩn bị demo mô hình rủi ro và AI Agent |
+| [Task 8](task_8/Task_8.md) | [Nhật ký](task_8/task_8_tiendo.md) | Xây dựng dự án cuối khóa và rubric chấm |
+| [Task 9](task_9/Task_9.md) | [Nhật ký](task_9/task_9_tiendo.md) | Dạy thử, kiểm tra và đóng gói khóa học offline |
