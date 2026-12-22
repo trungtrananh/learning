@@ -1,33 +1,34 @@
-# Task 2 — Xây dựng ca vay tiêu dùng và bộ dữ liệu giả lập
+# Task 2 — Xây dựng ca churn thẻ và bộ dữ liệu giả lập
 
 > Loại tài liệu **Master** · [Tiến độ](task_2_tiendo.md) · [Checklist](../check_list.md)  
-> Phạm vi **Chuẩn bị dữ liệu dùng chung cho buổi 2–9.**
+> Phạm vi **Bộ dữ liệu xuyên suốt buổi 1–8.**
 
 ## Mục tiêu
 
-Tạo một bộ dữ liệu nhất quán để tái hiện danh mục vay tiêu dùng, kiểm thử kết quả và sử dụng lại qua bốn công cụ.
+Tạo bộ dữ liệu thẻ có thể sinh lại, dùng chung cho Excel, SQL, Python và Power BI.
 
 ## Đầu vào và phụ thuộc
 
-- Bắt đầu khi đầu ra của [Task 1](../task_1/Task_1.md) đã sẵn sàng. Xem mục sản phẩm và bài kiểm tra trong nhật ký của Task đó.
-- [Kiến trúc tham chiếu](../kientruc_hethong.md)
-- [Đề cương](../de_cuong_khoa_hoc.md)
+- Bắt đầu khi đầu ra của [Task 1](../task_1/Task_1.md) đã sẵn sàng. Xem sản phẩm và kết quả kiểm tra trong nhật ký của Task đó.
+- [Đề cương hiện hành](../de_cuong_khoa_hoc.md)
+- [Bàn giao và quy ước dữ liệu](../ban_giao.md)
+- [Kiến trúc](../kientruc_hethong.md)
 
 ## Sản phẩm cần bàn giao
 
-- Bộ CSV giả lập và script sinh lại với seed cố định cho khách hàng, khoản vay, kỳ trả nợ, giao dịch thu nợ và snapshot dư nợ theo kỳ.
-- Từ điển trường, khóa, grain, cách xử lý trả một phần, sơ đồ quan hệ, nguồn gốc dữ liệu và ngày chốt chuẩn.
-- Tệp đáp án chuẩn cho số khoản vay, tổng dư nợ và tỷ lệ quá hạn theo dư nợ. Dữ liệu có bản gốc lỗi có chủ đích và bản sạch kiểm chuẩn.
+- CSV và script sinh dữ liệu có seed cho khách hàng, hồ sơ thẻ, giao dịch chi tiêu, sao kê và snapshot dư nợ/hạn mức/quá hạn. Có tập nhỏ cho buổi đầu và các kỳ quan sát đủ để thực hành chia theo thời gian.
+- Từ điển dữ liệu, bảng quan hệ, quy tắc xử lý cửa sổ 14/28 và 84 ngày, cách xác định nhãn đủ theo dõi.
+- Bảng kiểm chuẩn gồm số thẻ đủ điều kiện, số nhãn churn theo kỳ đã đủ theo dõi, tổng số tiền giao dịch và số hồ sơ có cờ tín dụng. Tách đáp án khỏi dữ liệu học viên.
 
-Vị trí dự kiến trong repo:
+Vị trí dự kiến trong repo
 
 - `course/credit-risk/data/`
 - `course/credit-risk/case-study/`
 
 ## Tiêu chí nghiệm thu
 
-- [ ] Có ca đúng hạn, dư nợ quá hạn, trả một phần, nhiều kỳ chậm, khoản tất toán và bản ghi lỗi có lời giải.
-- [ ] Tái tạo được cùng dữ liệu từ seed. Kiểm tra khóa, bội số của phép nối, phạm vi ngày và chênh lệch số dư.
-- [ ] Tài liệu giải thích rõ tử số, mẫu số, đơn vị và ngày chốt của từng chỉ số. Đáp án chuẩn tách khỏi tệp học viên.
+- [ ] Dữ liệu có thẻ hoạt động, churn, chưa từng chi tiêu, đã đóng, thiếu lịch sử, giao dịch trùng và hồ sơ có hành vi chi tiêu tương tự nhưng khác cờ tín dụng để minh họa.
+- [ ] Một khách hàng có thể có nhiều thẻ. Khóa một thẻ mỗi ngày quan sát là duy nhất. Dữ liệu được tái tạo từ seed và các tổng kiểm chuẩn có ngày chốt, mẫu số rõ ràng.
+- [ ] Các kỳ được thiết kế để chỉ số mô hình và tỷ lệ churn thực tế đọc được trên kỳ có đủ nhãn. Snapshot có đủ thông tin để tính DPD và mức sử dụng hạn mức.
 
 Khi bàn giao, ghi đường dẫn sản phẩm và kết quả kiểm tra vào [nhật ký](task_2_tiendo.md), rồi cập nhật dòng Task 2 trong [checklist](../check_list.md).

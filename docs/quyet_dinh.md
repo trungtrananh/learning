@@ -2,6 +2,17 @@
 
 > Loại tài liệu **Quyết định** · [Danh mục tài liệu](README.md)
 
+## Quyết định hiện hành
+
+| Mã | Ngày | Nguồn | Quyết định |
+|---|---|---|---|
+| D-06 | 22/12/2026 | Chủ dự án, đề cương 8 buổi | Dạy trực tiếp 8 buổi × 120 phút cho người mới. Cập nhật thời lượng của D-01 và thay lịch chuẩn TK-01. |
+| D-07 | 22/12/2026 | Chủ dự án, lựa chọn 2B | Dùng churn thẻ tín dụng làm ca thực hành xuyên suốt. Dashboard kết hợp tín hiệu quá hạn và mức sử dụng hạn mức để phân luồng rà soát. Thay D-03. |
+| D-08 | 22/12/2026 | Chủ dự án, lựa chọn 1A | Học viên tự huấn luyện và đánh giá một mô hình cơ bản. Đề cương chọn Logistic Regression cho lab và LightGBM cho demo giảng viên. Bổ sung đầu ra mô hình vào D-02. |
+| D-09 | 22/12/2026 | Chủ dự án, lựa chọn 3A | Dùng dữ liệu thẻ giả lập theo định nghĩa và nhóm biến của ca tham chiếu, xuyên suốt Excel, SQL, Python và Power BI. |
+
+## Quyết định ban đầu
+
 | Mã | Ngày | Nguồn | Quyết định |
 |---|---|---|---|
 | D-01 | 21/12/2026 | Chủ dự án | Khóa offline 8–10 buổi, mỗi buổi khoảng 120 phút. Đối tượng là người ngoài ngành ngân hàng hoặc người mới tìm hiểu phân tích dữ liệu ngân hàng. |
